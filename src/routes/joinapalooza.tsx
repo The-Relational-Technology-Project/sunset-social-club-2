@@ -4,11 +4,11 @@ import { useServerFn } from "@tanstack/react-start";
 import { submitJoinapalooza } from "@/lib/joinapalooza.functions";
 import { ArrowLeft, ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import morningCircle from "@/assets/joinapalooza-morning-circle.jpg.asset.json";
+import community from "@/assets/joinapalooza-community.jpg.asset.json";
 import neighbors from "@/assets/joinapalooza-neighbors.png.asset.json";
 import park from "@/assets/joinapalooza-park.jpg.asset.json";
 import dragon from "@/assets/joinapalooza-dragon.jpg.asset.json";
-import shareHeader from "@/assets/joinapalooza-header.jpg.asset.json";
+import shareHeader from "@/assets/joinapalooza-community-header.jpg.asset.json";
 
 const TITLE = "The Sunset Join-A-Palooza | Sunset Social Club";
 const DESC = "Join us Saturday, January 30, 2027, 11am to 2pm (final timing TBD) at Sunset Village Music Hall, 4114 Judah St. A free neighborhood joining fair for local groups, clubs, organizations, and neighbors. Sign up to participate!";
@@ -43,7 +43,7 @@ function JoinapaloozaPage() {
   return (
     <main className="joinapalooza-page view-enter bg-jap-cream text-jap-plum">
       <section className="relative overflow-hidden bg-jap-plum text-jap-cream">
-        <img src={morningCircle.url} alt="Neighbors gathering in a circle at a Sunset neighborhood schoolyard" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+        <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" className="absolute inset-0 h-full w-full object-cover object-bottom" />
         <div className="relative bg-jap-plum px-5 pt-5 pb-8 sm:pb-10">
           <div className="mx-auto max-w-[960px]">
             <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">

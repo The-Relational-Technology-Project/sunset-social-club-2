@@ -42,8 +42,7 @@ const cta =
 function JoinapaloozaPage() {
   return (
     <main className="joinapalooza-page view-enter bg-jap-cream text-jap-plum">
-      <section className="relative overflow-hidden bg-jap-plum text-jap-cream">
-        <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+      <section className="text-jap-cream">
         <div className="relative bg-jap-plum px-5 pt-5 pb-8 sm:pb-10">
           <div className="mx-auto max-w-[960px]">
             <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
@@ -57,7 +56,9 @@ function JoinapaloozaPage() {
             </Button>
           </div>
         </div>
-        <div className="relative h-48 sm:h-72 lg:h-80" />
+        <div className="bg-jap-cream px-5 py-6 sm:py-8">
+          <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" width={1024} height={768} className="mx-auto block h-auto w-full max-w-[960px] rounded-lg" />
+        </div>
       </section>
 
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">

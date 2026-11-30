@@ -8,9 +8,11 @@ import morningCircle from "@/assets/joinapalooza-morning-circle.jpg.asset.json";
 import neighbors from "@/assets/joinapalooza-neighbors.png.asset.json";
 import park from "@/assets/joinapalooza-park.jpg.asset.json";
 import dragon from "@/assets/joinapalooza-dragon.jpg.asset.json";
+import shareHeader from "@/assets/joinapalooza-header.jpg.asset.json";
 
 const TITLE = "The Sunset Join-A-Palooza | Sunset Social Club";
-const DESC = "Neighborhood groups, clubs, orgs, and associations: sign up to send a rep and meet neighbors at the Sunset Join-A-Palooza.";
+const DESC = "Join us Saturday, January 30, 2027, 11am to 2pm (final timing TBD) at Sunset Village Music Hall, 4114 Judah St. A free neighborhood joining fair for local groups, clubs, organizations, and neighbors. Sign up to participate!";
+const SHARE_IMAGE = `https://sunsetsocialclub.org${shareHeader.url}`;
 
 export const Route = createFileRoute("/joinapalooza")({
   head: () => ({
@@ -21,7 +23,14 @@ export const Route = createFileRoute("/joinapalooza")({
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:image", content: SHARE_IMAGE },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "The Sunset Join-A-Palooza header above a neighborhood gathering" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESC },
+      { name: "twitter:image", content: SHARE_IMAGE },
     ],
   }),
   component: JoinapaloozaPage,

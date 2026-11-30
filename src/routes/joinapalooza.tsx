@@ -48,7 +48,8 @@ function JoinapaloozaPage() {
             <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
               <Link to="/"><ArrowLeft aria-hidden="true" />Sunset Social Club</Link>
             </Button>
-            <h1 className="mt-7 text-[2.75rem] font-bold leading-[1.08] sm:text-[4.5rem] lg:text-[5rem]">
+            <p className="mt-7 text-xl font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
+            <h1 className="mt-3 text-[2.75rem] font-bold leading-[1.08] sm:text-[4.5rem] lg:text-[5rem]">
               The Sunset<br /><span className="italic text-jap-lime">Join-A-Palooza!</span>
             </h1>
             <Button asChild className={cta + " mt-7"}>

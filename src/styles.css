@@ -208,4 +208,11 @@
   --color-jap-lilac: #DCBCE8;
   --color-jap-lime: #D9E86E;
   --color-jap-cream: #FAF3EA;
+  --font-jap-display: "Fraunces", Georgia, serif;
+}
+
+.joinapalooza-page { letter-spacing: 0; }
+.joinapalooza-page h1, .joinapalooza-page h2 {
+  font-family: var(--font-jap-display);
+  letter-spacing: 0;
 }

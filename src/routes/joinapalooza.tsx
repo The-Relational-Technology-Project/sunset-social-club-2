@@ -2,12 +2,19 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { submitJoinapalooza } from "@/lib/joinapalooza.functions";
+import { ArrowLeft, ArrowDown, ArrowUpRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import morningCircle from "@/assets/joinapalooza-morning-circle.jpg.asset.json";
+import neighbors from "@/assets/joinapalooza-neighbors.png.asset.json";
+import park from "@/assets/joinapalooza-park.jpg.asset.json";
+import dragon from "@/assets/joinapalooza-dragon.jpg.asset.json";
 
 const TITLE = "The Sunset Join-A-Palooza | Sunset Social Club";
 const DESC = "Neighborhood groups, clubs, orgs, and associations: sign up to send a rep and meet neighbors at the Sunset Join-A-Palooza.";
 
 export const Route = createFileRoute("/joinapalooza")({
   head: () => ({
+    links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght,SOFT,WONK@0,700,50,1;1,700,50,1&display=swap" }],
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -21,53 +28,69 @@ export const Route = createFileRoute("/joinapalooza")({
 });
 
 const cta =
-  "inline-flex min-h-[48px] items-center justify-center rounded-full bg-jap-lime px-6 py-3 font-extrabold uppercase tracking-wide text-jap-plum transition-transform hover:-translate-y-0.5";
+  "h-auto min-h-[48px] whitespace-normal rounded-full bg-jap-lime px-6 py-3 text-base font-extrabold text-jap-plum hover:bg-jap-lime/90";
 
 function JoinapaloozaPage() {
   return (
-    <main className="view-enter bg-jap-cream text-jap-plum">
-      <section className="relative overflow-hidden bg-jap-plum px-5 pt-12 pb-14 text-jap-cream">
-        <div aria-hidden="true" className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-jap-lilac opacity-90" />
-        <div aria-hidden="true" className="absolute -left-16 -top-16 h-40 w-40 rounded-full bg-jap-lilac opacity-40" />
-        <div className="relative mx-auto max-w-[860px]">
-          <Link to="/" className="text-sm font-semibold text-jap-lilac underline hover:text-jap-lime">
-            Sunset Social Club
-          </Link>
-          <h1 className="mt-4 text-[2.8rem] font-black uppercase leading-[0.95] tracking-tight sm:text-[4.5rem]">
-            The Sunset<br />Join-A-Palooza!
-          </h1>
-          <div aria-hidden="true" className="mt-4 h-2 w-40 rounded-full bg-jap-lime" />
-          <dl className="mt-6 space-y-1 text-lg">
+    <main className="joinapalooza-page view-enter bg-jap-cream text-jap-plum">
+      <section className="relative overflow-hidden bg-jap-plum text-jap-cream">
+        <img src={morningCircle.url} alt="Neighbors gathering in a circle at a Sunset neighborhood schoolyard" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+        <div className="relative bg-jap-plum px-5 pt-5 pb-8 sm:pb-10">
+          <div className="mx-auto max-w-[960px]">
+            <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
+              <Link to="/"><ArrowLeft aria-hidden="true" />Sunset Social Club</Link>
+            </Button>
+            <h1 className="mt-7 text-[2.75rem] font-bold leading-[1.08] sm:text-[4.5rem] lg:text-[5rem]">
+              The Sunset<br /><span className="italic text-jap-lime">Join-A-Palooza!</span>
+            </h1>
+            <Button asChild className={cta + " mt-7"}>
+              <a href="#signup">Sign up to participate<ArrowDown aria-hidden="true" /></a>
+            </Button>
+          </div>
+        </div>
+        <div className="relative h-48 sm:h-72 lg:h-80" />
+      </section>
+
+      <section className="bg-jap-lilac px-5 py-7 sm:py-9">
+        <div className="mx-auto max-w-[960px]">
+          <dl className="space-y-2 text-base sm:text-lg">
             <div><dt className="inline font-extrabold">When: </dt><dd className="inline">Saturday, January 30, 11am to 2pm (final timing TBD)</dd></div>
             <div><dt className="inline font-extrabold">Where: </dt><dd className="inline">Sunset Village Music Hall, 4114 Judah St</dd></div>
             <div><dt className="inline font-extrabold">Cost: </dt><dd className="inline">free for groups and free for neighbors</dd></div>
           </dl>
-          <a href="#signup" className={cta + " mt-8"}>Sign up to participate</a>
         </div>
       </section>
 
-      <section className="mx-auto max-w-[860px] space-y-5 px-5 py-12 text-[1.05rem] leading-relaxed">
+      <section className="mx-auto max-w-[800px] space-y-6 px-5 py-10 text-[1.05rem] leading-relaxed sm:py-14 sm:text-lg">
         <p>The idea is simple. Neighborhood groups, clubs, orgs, and associations each send someone to say hello, and neighbors (hopefully hundreds) wander through and find something to join. Think community fair meets science fair, low key and neighborly. Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
-        <p className="rounded-3xl bg-jap-lilac p-6 text-lg font-bold">Can your group send a rep to meet neighbors? We're picturing a poster on the wall for each group and many good conversations.</p>
+        <p className="border-l-4 border-jap-plum pl-5 font-jap-display text-2xl font-bold leading-snug sm:text-[1.75rem]">Can your group send a rep to meet neighbors? We're picturing a poster on the wall for each group and many good conversations.</p>
         <p>If you're interested, submit the interest form here and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
         <p>Questions can go to the <Link to="/contact" className="font-bold underline hover:text-ink">SSC contact form</Link>.</p>
       </section>
 
+      <div className="mx-auto mb-12 grid max-w-[960px] grid-cols-2 gap-3 px-5 sm:gap-5">
+        <img src={neighbors.url} alt="Neighbors chatting together at a community gathering" loading="lazy" className="col-span-2 aspect-[16/9] w-full rounded-lg object-cover" />
+        <img src={park.url} alt="Neighbors enjoying a gathering on the grass under the trees" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={dragon.url} alt="A dragon procession along Ocean Beach at sunset" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+      </div>
+
       <section id="signup" className="scroll-mt-6 bg-jap-plum px-5 py-12 text-jap-cream">
         <div className="mx-auto max-w-[640px]">
-          <h2 className="text-[2rem] font-black uppercase leading-tight">Sign up to participate</h2>
+          <h2 className="text-[2rem] font-bold leading-tight sm:text-[2.5rem]">Sign up to participate</h2>
           <SignupForm />
         </div>
       </section>
 
       <div className="px-5 py-8 text-center">
-        <Link to="/" className="font-bold underline">Back to Sunset Social Club</Link>
+        <Button asChild variant="link" className="h-auto whitespace-normal text-jap-plum">
+          <Link to="/"><ArrowLeft aria-hidden="true" />Back to Sunset Social Club</Link>
+        </Button>
       </div>
     </main>
   );
 }
 
-const input = "mt-1 w-full rounded-xl border-2 border-jap-lilac bg-jap-cream px-4 py-3 text-jap-plum focus:border-jap-lime focus:outline-none";
+const input = "mt-1 w-full rounded-lg border-2 border-jap-lilac bg-jap-cream px-4 py-3 text-base text-jap-plum focus:border-jap-lime focus:outline-none";
 const label = "block text-sm font-bold";
 
 function SignupForm() {
@@ -107,9 +130,10 @@ function SignupForm() {
         <label htmlFor="jap-company">Company</label>
         <input id="jap-company" tabIndex={-1} autoComplete="off" value={f.company} onChange={set("company")} />
       </div>
-      <button type="submit" disabled={status === "sending"} className={cta}>
+      <Button type="submit" disabled={status === "sending"} className={cta}>
         {status === "sending" ? "Sending" : "Submit"}
-      </button>
+        <ArrowUpRight aria-hidden="true" />
+      </Button>
       {status === "done" && <p role="status" className="font-bold text-jap-lime">Thank you! We'll be in touch with details.</p>}
       {status === "limited" && <p role="status">Too many submissions right now. Please try again later.</p>}
       {status === "error" && <p role="status">Something went wrong. Please try again.</p>}

@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep holiday announcement decorations presentational, scoped to the holiday tone, and disable their animation for reduced-motion preferences so other announcements and accessibility remain unaffected.
+- Treat Join-A-Palooza as a standalone page in the root layout, with page-scoped typography and its own home links, so shared navigation and announcements remain unchanged elsewhere.

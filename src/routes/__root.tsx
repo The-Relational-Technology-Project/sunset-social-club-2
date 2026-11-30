@@ -92,8 +92,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "Sunset Social Club" },
       { name: "twitter:description", content: "A club for our neighborhood. Neighbors coming together to strengthen our social fabric." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/sgdTduTHyPMlmw7r5fN0W9CHg9J2/social-images/social-1783635929033-Screenshot_2026-07-09_at_3.25.11_PM.webp" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/sgdTduTHyPMlmw7r5fN0W9CHg9J2/social-images/social-1783635929033-Screenshot_2026-07-09_at_3.25.11_PM.webp" },
     ],
     links: [
       {
@@ -125,7 +123,7 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const isStandalone = pathname.startsWith("/jukebox");
+  const isStandalone = pathname.startsWith("/jukebox") || pathname === "/joinapalooza" || pathname === "/joinapalooza/";
 
   return (
     <QueryClientProvider client={queryClient}>

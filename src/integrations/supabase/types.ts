@@ -296,6 +296,39 @@ export type Database = {
         }
         Relationships: []
       }
+      joinapalooza_signups: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          ip_hash: string | null
+          links: string | null
+          name: string
+          notes: string | null
+          organization: string
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          ip_hash?: string | null
+          links?: string | null
+          name: string
+          notes?: string | null
+          organization: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          ip_hash?: string | null
+          links?: string | null
+          name?: string
+          notes?: string | null
+          organization?: string
+        }
+        Relationships: []
+      }
       jukebox_settings: {
         Row: {
           current_event_label: string | null

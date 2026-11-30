@@ -202,3 +202,10 @@
     transform: none;
   }
 }
+
+@theme {
+  --color-jap-plum: #5A2148;
+  --color-jap-lilac: #DCBCE8;
+  --color-jap-lime: #D9E86E;
+  --color-jap-cream: #FAF3EA;
+}

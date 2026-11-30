@@ -15,6 +15,7 @@ import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EventfeedbackRouteImport } from './routes/eventfeedback'
 import { Route as JoinRouteImport } from './routes/join'
+import { Route as JoinapaloozaRouteImport } from './routes/joinapalooza'
 import { Route as JukeboxRouteImport } from './routes/jukebox'
 import { Route as PotluckRouteImport } from './routes/potluck'
 import { Route as PrivacyRouteImport } from './routes/privacy'
@@ -59,6 +60,11 @@ const EventfeedbackRoute = EventfeedbackRouteImport.update({
 const JoinRoute = JoinRouteImport.update({
   id: '/join',
   path: '/join',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinapaloozaRoute = JoinapaloozaRouteImport.update({
+  id: '/joinapalooza',
+  path: '/joinapalooza',
   getParentRoute: () => rootRouteImport,
 } as any)
 const JukeboxRoute = JukeboxRouteImport.update({
@@ -150,6 +156,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/eventfeedback': typeof EventfeedbackRoute
   '/join': typeof JoinRoute
+  '/joinapalooza': typeof JoinapaloozaRoute
   '/jukebox': typeof JukeboxRoute
   '/potluck': typeof PotluckRoute
   '/privacy': typeof PrivacyRoute
@@ -173,6 +180,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/eventfeedback': typeof EventfeedbackRoute
   '/join': typeof JoinRoute
+  '/joinapalooza': typeof JoinapaloozaRoute
   '/jukebox': typeof JukeboxRoute
   '/potluck': typeof PotluckRoute
   '/privacy': typeof PrivacyRoute
@@ -198,6 +206,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/eventfeedback': typeof EventfeedbackRoute
   '/join': typeof JoinRoute
+  '/joinapalooza': typeof JoinapaloozaRoute
   '/jukebox': typeof JukeboxRoute
   '/potluck': typeof PotluckRoute
   '/privacy': typeof PrivacyRoute
@@ -223,6 +232,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/eventfeedback'
     | '/join'
+    | '/joinapalooza'
     | '/jukebox'
     | '/potluck'
     | '/privacy'
@@ -246,6 +256,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/eventfeedback'
     | '/join'
+    | '/joinapalooza'
     | '/jukebox'
     | '/potluck'
     | '/privacy'
@@ -270,6 +281,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/eventfeedback'
     | '/join'
+    | '/joinapalooza'
     | '/jukebox'
     | '/potluck'
     | '/privacy'
@@ -295,6 +307,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   EventfeedbackRoute: typeof EventfeedbackRoute
   JoinRoute: typeof JoinRoute
+  JoinapaloozaRoute: typeof JoinapaloozaRoute
   JukeboxRoute: typeof JukeboxRoute
   PotluckRoute: typeof PotluckRoute
   PrivacyRoute: typeof PrivacyRoute
@@ -354,6 +367,13 @@ declare module '@tanstack/react-router' {
       path: '/join'
       fullPath: '/join'
       preLoaderRoute: typeof JoinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/joinapalooza': {
+      id: '/joinapalooza'
+      path: '/joinapalooza'
+      fullPath: '/joinapalooza'
+      preLoaderRoute: typeof JoinapaloozaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/jukebox': {
@@ -489,6 +509,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   EventfeedbackRoute: EventfeedbackRoute,
   JoinRoute: JoinRoute,
+  JoinapaloozaRoute: JoinapaloozaRoute,
   JukeboxRoute: JukeboxRoute,
   PotluckRoute: PotluckRoute,
   PrivacyRoute: PrivacyRoute,

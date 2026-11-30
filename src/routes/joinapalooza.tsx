@@ -56,9 +56,6 @@ function JoinapaloozaPage() {
             </Button>
           </div>
         </div>
-        <div className="bg-jap-cream px-5 py-6 sm:py-8">
-          <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" width={1024} height={768} className="mx-auto block h-auto w-full max-w-[960px] rounded-lg" />
-        </div>
       </section>
 
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">
@@ -79,7 +76,8 @@ function JoinapaloozaPage() {
       </section>
 
       <div className="mx-auto mb-12 grid max-w-[960px] grid-cols-2 gap-3 px-5 sm:gap-5">
-        <img src={neighbors.url} alt="Neighbors chatting together at a community gathering" loading="lazy" className="col-span-2 aspect-[16/9] w-full rounded-lg object-cover" />
+        <img src={neighbors.url} alt="Neighbors chatting together at a community gathering" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" loading="lazy" width={1024} height={768} className="aspect-[4/3] w-full rounded-lg object-cover" />
         <img src={park.url} alt="Neighbors enjoying a gathering on the grass under the trees" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
         <img src={dragon.url} alt="A dragon procession along Ocean Beach at sunset" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
       </div>

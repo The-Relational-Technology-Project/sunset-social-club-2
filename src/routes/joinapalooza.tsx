@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
+import { PartyPopper } from "lucide-react";
 import { useServerFn } from "@tanstack/react-start";
 import { submitJoinapalooza } from "@/lib/joinapalooza.functions";
 import { Button } from "@/components/ui/button";
@@ -50,19 +51,13 @@ function JoinapaloozaPage() {
             <p className="mt-7 text-lg font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
             <div className="mt-5">
               <h1 className="min-w-0 text-[4.5rem] font-black uppercase leading-[0.95] sm:text-[6rem] lg:text-[8rem]">
-                <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span>Palooza!</span></span>
+                <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span className="relative inline-block pr-12 sm:pr-16">Palooza!<span aria-hidden="true" className="jap-cannon"><PartyPopper className="h-full w-full" strokeWidth={1.8} />{Array.from({ length: 12 }, (_, i) => <span key={i} className="jap-confetti" />)}</span></span></span>
               </h1>
               <p className="mt-3 font-jap-display text-3xl font-bold sm:text-4xl">The Sunset Edition</p>
             </div>
             <Button asChild className={cta + " mt-7"}>
               <a href="#signup">Save a spot for your group to represent</a>
             </Button>
-            <div className="jap-conversations mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-              <p className="jap-speech bg-jap-cream text-jap-plum">Want to get involved in a meaningful neighborhood organization?</p>
-              <p className="jap-speech bg-jap-lilac text-jap-plum">Wanna join our skee-ball league?</p>
-              <p className="jap-speech bg-jap-lime text-jap-plum">Advocate for bike safety with us!</p>
-              <p className="jap-speech bg-jap-cream text-jap-plum">Romance book club…any takers?</p>
-            </div>
           </div>
         </div>
       </section>

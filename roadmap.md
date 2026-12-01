@@ -8,3 +8,4 @@
 - [x] Remove page icons and move the photo gallery directly beneath the core event details.
 - [x] Apply Sandi’s PDF edits: enlarged title and subtitle, speech bubbles, revised invitation, What details, linked interest form, and updated introduction.
 - [x] Verify the revised page and form links on desktop and mobile.
+- [x] Replace speech bubbles with a confetti cannon beside Palooza and verify sizing and reduced-motion support.

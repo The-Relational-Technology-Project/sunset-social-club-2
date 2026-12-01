@@ -217,33 +217,49 @@
   letter-spacing: 0;
 }
 
-.jap-speech {
-  position: relative;
-  margin-bottom: 12px;
-  border-radius: 8px;
-  padding: 16px;
-  font-size: 16px;
-  font-weight: 800;
-  line-height: 1.3;
-  animation: jap-speech-arrive 0.7s ease-out both;
-}
-.jap-speech::after {
-  content: "";
+.jap-cannon {
   position: absolute;
-  top: 100%;
-  left: 24px;
-  width: 18px;
-  height: 12px;
-  background-color: inherit;
-  clip-path: polygon(0 0, 100% 0, 0 100%);
+  right: 0;
+  bottom: 0.12em;
+  width: 40px;
+  height: 40px;
+  color: var(--color-jap-lilac);
+  pointer-events: none;
 }
-.jap-speech:nth-child(2) { animation-delay: 0.25s; }
-.jap-speech:nth-child(3) { animation-delay: 0.5s; }
-.jap-speech:nth-child(4) { animation-delay: 0.75s; }
-@keyframes jap-speech-arrive {
-  from { opacity: 0; transform: translateY(8px) scale(0.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+.jap-confetti {
+  --burst-x: -24px;
+  --burst-y: -64px;
+  position: absolute;
+  left: 55%;
+  top: 25%;
+  width: 6px;
+  height: 10px;
+  background: var(--color-jap-lime);
+  opacity: 0;
+  animation: jap-confetti-burst 2.4s ease-out 0.5s both;
+}
+.jap-confetti:nth-of-type(3n) { background: var(--color-jap-cream); border-radius: 50%; }
+.jap-confetti:nth-of-type(3n + 1) { background: var(--color-jap-lilac); }
+.jap-confetti:nth-of-type(2) { --burst-x: -40px; --burst-y: -45px; }
+.jap-confetti:nth-of-type(3) { --burst-x: -12px; --burst-y: -85px; }
+.jap-confetti:nth-of-type(4) { --burst-x: 8px; --burst-y: -70px; }
+.jap-confetti:nth-of-type(5) { --burst-x: 26px; --burst-y: -55px; }
+.jap-confetti:nth-of-type(6) { --burst-x: -35px; --burst-y: -90px; }
+.jap-confetti:nth-of-type(7) { --burst-x: 16px; --burst-y: -100px; }
+.jap-confetti:nth-of-type(8) { --burst-x: -54px; --burst-y: -72px; }
+.jap-confetti:nth-of-type(9) { --burst-x: 30px; --burst-y: -88px; }
+.jap-confetti:nth-of-type(10) { --burst-x: -4px; --burst-y: -48px; }
+.jap-confetti:nth-of-type(11) { --burst-x: -46px; --burst-y: -110px; }
+.jap-confetti:nth-of-type(12) { --burst-x: 20px; --burst-y: -35px; }
+@keyframes jap-confetti-burst {
+  0% { opacity: 0; transform: translate(0, 0) rotate(0); }
+  8% { opacity: 1; }
+  45% { opacity: 1; transform: translate(var(--burst-x), var(--burst-y)) rotate(180deg); }
+  100% { opacity: 0; transform: translate(var(--burst-x), 20px) rotate(400deg); }
+}
+@media (min-width: 640px) {
+  .jap-cannon { width: 56px; height: 56px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .jap-speech { animation: none; }
+  .jap-confetti { animation: none; }
 }

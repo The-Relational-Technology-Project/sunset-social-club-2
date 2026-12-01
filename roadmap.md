@@ -6,3 +6,5 @@
 - [x] Add group eligibility, limited-space and local-priority notes, and revise the shared-table invitation.
 - [x] Restyle the page as a playful flyer with block lettering, relevant icons, and larger core details.
 - [x] Remove page icons and move the photo gallery directly beneath the core event details.
+- [x] Apply Sandi’s PDF edits: enlarged title and subtitle, speech bubbles, revised invitation, What details, linked interest form, and updated introduction.
+- [x] Verify the revised page and form links on desktop and mobile.

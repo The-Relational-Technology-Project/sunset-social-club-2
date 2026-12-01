@@ -49,14 +49,20 @@ function JoinapaloozaPage() {
             </Button>
             <p className="mt-7 text-lg font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
             <div className="mt-5">
-              <h1 className="min-w-0 text-[4rem] font-black uppercase leading-[0.95] sm:text-[5.5rem] lg:text-[6.5rem]">
-                <span className="block text-[2.5rem] leading-tight sm:text-[3.5rem]">The Sunset</span>
+              <h1 className="min-w-0 text-[4.5rem] font-black uppercase leading-[0.95] sm:text-[6rem] lg:text-[8rem]">
                 <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span>Palooza!</span></span>
               </h1>
+              <p className="mt-3 font-jap-display text-3xl font-bold sm:text-4xl">The Sunset Edition</p>
             </div>
             <Button asChild className={cta + " mt-7"}>
-              <a href="#signup">Sign up to participate</a>
+              <a href="#signup">Save a spot for your group to represent</a>
             </Button>
+            <div className="jap-conversations mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+              <p className="jap-speech bg-jap-cream text-jap-plum">Want to get involved in a meaningful neighborhood organization?</p>
+              <p className="jap-speech bg-jap-lilac text-jap-plum">Wanna join our skee-ball league?</p>
+              <p className="jap-speech bg-jap-lime text-jap-plum">Advocate for bike safety with us!</p>
+              <p className="jap-speech bg-jap-cream text-jap-plum">Romance book club…any takers?</p>
+            </div>
           </div>
         </div>
       </section>
@@ -64,6 +70,7 @@ function JoinapaloozaPage() {
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">
         <div className="mx-auto max-w-[960px]">
           <dl className="grid gap-x-10 gap-y-6 md:grid-cols-2">
+            <div className="md:col-span-2"><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">What: </dt><dd className="mt-1 text-xl font-bold leading-snug">Groups, clubs, orgs, and associations sharing a room with a bunch of neighbors cycling through to learn about them and meet each other!</dd></div>
             <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">When: </dt><dd className="mt-1 text-xl font-bold leading-snug">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div>
             <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Where: </dt><dd className="mt-1 text-xl font-bold leading-snug">Sunset Village Music Hall, 4114 Judah St</dd></div>
             <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Cost: </dt><dd className="mt-1 text-xl font-bold leading-snug">free for groups and free for neighbors</dd></div>
@@ -80,11 +87,13 @@ function JoinapaloozaPage() {
       </div>
 
       <section className="mx-auto max-w-[800px] space-y-6 px-5 py-10 text-[1.05rem] leading-relaxed sm:py-14 sm:text-lg">
-        <p>The idea is simple. Neighborhood groups, clubs, orgs, and associations each send someone to say hello, and neighbors (hopefully hundreds) wander through and find something to join. Think community fair meets science fair, low key and neighborly. Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
+        <p>What’s happening in the Sunset?! How do we get involved? Where do we connect with other people with similar interests? Join-a-Palooza gets neighborhood groups, clubs, orgs, and associations in the same room with neighbors who are ready to join something! (Or are at least join-curious!)</p>
+        <p>If you’re part of a group, please consider sending a representative or two to meet hopefully hundreds of neighbors who will wander through and find something to join.</p>
+        <p>Think college campus club fair, but for adults! Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
         <div className="border-y-2 border-jap-lilac py-6"><p className="text-2xl font-extrabold leading-snug">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
         <p>Space is limited, so sign up soon so we can save your spot.</p>
         <p>Priority will be given to Sunset or West side groups, since those will more readily serve our neighbors.</p>
-        <p>If you're interested, submit the interest form here and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
+        <p>If you're interested, submit the <a href="#signup" className="font-bold underline hover:text-ink">interest form here</a> and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
         <p>Questions can go to the <Link to="/contact" className="font-bold underline hover:text-ink">SSC contact form</Link>.</p>
       </section>
 

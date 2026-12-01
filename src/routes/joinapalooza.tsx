@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { submitJoinapalooza } from "@/lib/joinapalooza.functions";
-import { ArrowLeft, ArrowDown, ArrowUpRight, CalendarDays, MapPin, Ticket, UsersRound, Handshake, MessagesSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import community from "@/assets/joinapalooza-community.jpg.asset.json";
 import neighbors from "@/assets/joinapalooza-neighbors.png.asset.json";
@@ -46,18 +45,17 @@ function JoinapaloozaPage() {
         <div className="relative bg-jap-plum px-5 pt-5 pb-8 sm:pb-10">
           <div className="mx-auto max-w-[960px]">
             <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
-              <Link to="/"><ArrowLeft aria-hidden="true" />Sunset Social Club</Link>
+              <Link to="/">Sunset Social Club</Link>
             </Button>
-            <p className="mt-7 flex items-center gap-3 text-lg font-extrabold text-jap-lilac sm:text-2xl"><UsersRound aria-hidden="true" className="size-7 shrink-0" />Call for Neighborhood Groups</p>
-            <div className="mt-5 flex items-center justify-between gap-8">
+            <p className="mt-7 text-lg font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
+            <div className="mt-5">
               <h1 className="min-w-0 text-[4rem] font-black uppercase leading-[0.95] sm:text-[5.5rem] lg:text-[6.5rem]">
                 <span className="block text-[2.5rem] leading-tight sm:text-[3.5rem]">The Sunset</span>
                 <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span>Palooza!</span></span>
               </h1>
-              <Handshake aria-hidden="true" className="hidden size-28 shrink-0 -rotate-12 text-jap-lilac lg:block" strokeWidth={1.5} />
             </div>
             <Button asChild className={cta + " mt-7"}>
-              <a href="#signup">Sign up to participate<ArrowDown aria-hidden="true" /></a>
+              <a href="#signup">Sign up to participate</a>
             </Button>
           </div>
         </div>
@@ -66,29 +64,30 @@ function JoinapaloozaPage() {
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">
         <div className="mx-auto max-w-[960px]">
           <dl className="grid gap-x-10 gap-y-6 md:grid-cols-2">
-            <div className="flex items-start gap-4"><CalendarDays aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">When: </dt><dd className="mt-1 text-xl font-bold leading-snug">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div></div>
-            <div className="flex items-start gap-4"><MapPin aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Where: </dt><dd className="mt-1 text-xl font-bold leading-snug">Sunset Village Music Hall, 4114 Judah St</dd></div></div>
-            <div className="flex items-start gap-4"><Ticket aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Cost: </dt><dd className="mt-1 text-xl font-bold leading-snug">free for groups and free for neighbors</dd></div></div>
-            <div className="flex items-start gap-4"><UsersRound aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Who: </dt><dd className="mt-1 text-xl font-bold leading-snug">any group (formal or informal) looking for people to join!</dd></div></div>
+            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">When: </dt><dd className="mt-1 text-xl font-bold leading-snug">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div>
+            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Where: </dt><dd className="mt-1 text-xl font-bold leading-snug">Sunset Village Music Hall, 4114 Judah St</dd></div>
+            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Cost: </dt><dd className="mt-1 text-xl font-bold leading-snug">free for groups and free for neighbors</dd></div>
+            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Who: </dt><dd className="mt-1 text-xl font-bold leading-snug">any group (formal or informal) looking for people to join!</dd></div>
           </dl>
         </div>
       </section>
 
+      <div className="mx-auto mt-8 grid max-w-[960px] grid-cols-2 gap-3 px-5 sm:gap-5">
+        <img src={neighbors.url} alt="Neighbors chatting together at a community gathering" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" loading="lazy" width={1024} height={768} className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={park.url} alt="Neighbors enjoying a gathering on the grass under the trees" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+        <img src={dragon.url} alt="A dragon procession along Ocean Beach at sunset" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
+      </div>
+
       <section className="mx-auto max-w-[800px] space-y-6 px-5 py-10 text-[1.05rem] leading-relaxed sm:py-14 sm:text-lg">
         <p>The idea is simple. Neighborhood groups, clubs, orgs, and associations each send someone to say hello, and neighbors (hopefully hundreds) wander through and find something to join. Think community fair meets science fair, low key and neighborly. Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
-        <div className="flex items-start gap-4 border-y-2 border-jap-lilac py-6"><MessagesSquare aria-hidden="true" className="mt-1 size-8 shrink-0" /><p className="text-2xl font-extrabold leading-snug">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
+        <div className="border-y-2 border-jap-lilac py-6"><p className="text-2xl font-extrabold leading-snug">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
         <p>Space is limited, so sign up soon so we can save your spot.</p>
         <p>Priority will be given to Sunset or West side groups, since those will more readily serve our neighbors.</p>
         <p>If you're interested, submit the interest form here and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
         <p>Questions can go to the <Link to="/contact" className="font-bold underline hover:text-ink">SSC contact form</Link>.</p>
       </section>
 
-      <div className="mx-auto mb-12 grid max-w-[960px] grid-cols-2 gap-3 px-5 sm:gap-5">
-        <img src={neighbors.url} alt="Neighbors chatting together at a community gathering" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
-        <img src={community.url} alt="Neighbors enjoying a lively outdoor gathering in the Sunset" loading="lazy" width={1024} height={768} className="aspect-[4/3] w-full rounded-lg object-cover" />
-        <img src={park.url} alt="Neighbors enjoying a gathering on the grass under the trees" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
-        <img src={dragon.url} alt="A dragon procession along Ocean Beach at sunset" loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
-      </div>
 
       <section id="signup" className="scroll-mt-6 bg-jap-plum px-5 py-12 text-jap-cream">
         <div className="mx-auto max-w-[640px]">
@@ -99,7 +98,7 @@ function JoinapaloozaPage() {
 
       <div className="px-5 py-8 text-center">
         <Button asChild variant="link" className="h-auto whitespace-normal text-jap-plum">
-          <Link to="/"><ArrowLeft aria-hidden="true" />Back to Sunset Social Club</Link>
+          <Link to="/">Back to Sunset Social Club</Link>
         </Button>
       </div>
     </main>
@@ -148,7 +147,6 @@ function SignupForm() {
       </div>
       <Button type="submit" disabled={status === "sending"} className={cta}>
         {status === "sending" ? "Sending" : "Submit"}
-        <ArrowUpRight aria-hidden="true" />
       </Button>
       {status === "done" && <p role="status" className="font-bold text-jap-lime">Thank you! We'll be in touch with details.</p>}
       {status === "limited" && <p role="status">Too many submissions right now. Please try again later.</p>}

@@ -209,9 +209,10 @@
   --color-jap-lime: #D9E86E;
   --color-jap-cream: #FAF3EA;
   --font-jap-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-jap-body: "Barlow", var(--font-sans);
 }
 
-.joinapalooza-page { letter-spacing: 0; }
+.joinapalooza-page { font-family: var(--font-jap-body); letter-spacing: 0; }
 .joinapalooza-page h1, .joinapalooza-page h2 {
   font-family: var(--font-jap-display);
   letter-spacing: 0;
@@ -221,8 +222,8 @@
   position: absolute;
   right: 0;
   bottom: 0.12em;
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   color: var(--color-jap-lilac);
   pointer-events: none;
 }
@@ -258,7 +259,7 @@
   100% { opacity: 0; transform: translate(var(--burst-x), 20px) rotate(400deg); }
 }
 @media (min-width: 640px) {
-  .jap-cannon { width: 56px; height: 56px; }
+  .jap-cannon { width: 44px; height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .jap-confetti { animation: none; }

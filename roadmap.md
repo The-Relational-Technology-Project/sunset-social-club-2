@@ -9,3 +9,5 @@
 - [x] Apply Sandi’s PDF edits: enlarged title and subtitle, speech bubbles, revised invitation, What details, linked interest form, and updated introduction.
 - [x] Verify the revised page and form links on desktop and mobile.
 - [x] Replace speech bubbles with a confetti cannon beside Palooza and verify sizing and reduced-motion support.
+
+- [x] Refine Join-A-Palooza mobile buttons, spacing, and lighter typography; verify mobile and desktop.

@@ -16,7 +16,7 @@ const SHARE_IMAGE = `https://sunsetsocialclub.org${shareHeader.url}`;
 
 export const Route = createFileRoute("/joinapalooza")({
   head: () => ({
-    links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&display=swap" }],
+    links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" }],
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/joinapalooza")({
 });
 
 const cta =
-  "h-auto min-h-[48px] whitespace-normal rounded-full bg-jap-lime px-6 py-3 text-base font-extrabold text-jap-plum hover:bg-jap-lime/90";
+  "h-auto min-h-12 w-full max-w-full whitespace-normal rounded-lg bg-jap-lime px-5 py-3 text-center text-base font-semibold leading-snug text-jap-plum shadow-none hover:bg-jap-lime/90 sm:w-auto";
 
 function JoinapaloozaPage() {
   return (
@@ -45,18 +45,18 @@ function JoinapaloozaPage() {
       <section className="text-jap-cream">
         <div className="relative bg-jap-plum px-5 pt-5 pb-8 sm:pb-10">
           <div className="mx-auto max-w-[960px]">
-            <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
+            <Button asChild variant="link" className="min-h-11 h-auto p-0 text-sm font-medium text-jap-lilac hover:text-jap-lime">
               <Link to="/">Sunset Social Club</Link>
             </Button>
-            <p className="mt-7 text-lg font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
+            <p className="mt-4 text-base font-semibold leading-snug text-jap-lilac sm:mt-6 sm:text-xl">Call for Neighborhood Groups</p>
             <div className="mt-5">
-              <h1 className="min-w-0 text-[4.5rem] font-black uppercase leading-[0.95] sm:text-[6rem] lg:text-[8rem]">
-                <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span className="relative inline-block pr-12 sm:pr-16">Palooza!<span aria-hidden="true" className="jap-cannon"><PartyPopper className="h-full w-full" strokeWidth={1.8} />{Array.from({ length: 12 }, (_, i) => <span key={i} className="jap-confetti" />)}</span></span></span>
+              <h1 className="min-w-0 text-[3.5rem] font-semibold uppercase leading-none sm:text-[5rem] lg:text-[7rem]">
+                <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span className="relative inline-block pr-10 sm:pr-14">Palooza!<span aria-hidden="true" className="jap-cannon"><PartyPopper className="h-full w-full" strokeWidth={1.8} />{Array.from({ length: 12 }, (_, i) => <span key={i} className="jap-confetti" />)}</span></span></span>
               </h1>
-              <p className="mt-3 font-jap-display text-3xl font-bold sm:text-4xl">The Sunset Edition</p>
+              <p className="mt-3 text-xl font-medium sm:text-2xl">The Sunset Edition</p>
             </div>
-            <Button asChild className={cta + " mt-7"}>
-              <a href="#signup">Save a spot for your group to represent</a>
+            <Button asChild className={cta + " mt-6 sm:mt-7"}>
+              <a href="#signup"><span className="min-w-0 text-balance">Save a spot for your group to represent</span></a>
             </Button>
           </div>
         </div>
@@ -64,12 +64,12 @@ function JoinapaloozaPage() {
 
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">
         <div className="mx-auto max-w-[960px]">
-          <dl className="grid gap-x-10 gap-y-6 md:grid-cols-2">
-            <div className="md:col-span-2"><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">What: </dt><dd className="mt-1 text-xl font-bold leading-snug">Groups, clubs, orgs, and associations sharing a room with a bunch of neighbors cycling through to learn about them and meet each other!</dd></div>
-            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">When: </dt><dd className="mt-1 text-xl font-bold leading-snug">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div>
-            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Where: </dt><dd className="mt-1 text-xl font-bold leading-snug">Sunset Village Music Hall, 4114 Judah St</dd></div>
-            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Cost: </dt><dd className="mt-1 text-xl font-bold leading-snug">free for groups and free for neighbors</dd></div>
-            <div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Who: </dt><dd className="mt-1 text-xl font-bold leading-snug">any group (formal or informal) looking for people to join!</dd></div>
+          <dl className="grid gap-x-10 gap-y-5 md:grid-cols-2">
+            <div className="md:col-span-2"><dt className="text-lg font-semibold leading-tight sm:text-xl">What: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Groups, clubs, orgs, and associations sharing a room with a bunch of neighbors cycling through to learn about them and meet each other!</dd></div>
+            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">When: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div>
+            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Where: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Sunset Village Music Hall, 4114 Judah St</dd></div>
+            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Cost: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">free for groups and free for neighbors</dd></div>
+            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Who: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">any group (formal or informal) looking for people to join!</dd></div>
           </dl>
         </div>
       </section>
@@ -85,7 +85,7 @@ function JoinapaloozaPage() {
         <p>What’s happening in the Sunset?! How do we get involved? Where do we connect with other people with similar interests? Join-a-Palooza gets neighborhood groups, clubs, orgs, and associations in the same room with neighbors who are ready to join something! (Or are at least join-curious!)</p>
         <p>If you’re part of a group, please consider sending a representative or two to meet hopefully hundreds of neighbors who will wander through and find something to join.</p>
         <p>Think college campus club fair, but for adults! Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
-        <div className="border-y-2 border-jap-lilac py-6"><p className="text-2xl font-extrabold leading-snug">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
+        <div className="border-y-2 border-jap-lilac py-6"><p className="text-xl font-medium leading-relaxed sm:text-2xl">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
         <p>Space is limited, so sign up soon so we can save your spot.</p>
         <p>Priority will be given to Sunset or West side groups, since those will more readily serve our neighbors.</p>
         <p>If you're interested, submit the <a href="#signup" className="font-bold underline hover:text-ink">interest form here</a> and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
@@ -95,7 +95,7 @@ function JoinapaloozaPage() {
 
       <section id="signup" className="scroll-mt-6 bg-jap-plum px-5 py-12 text-jap-cream">
         <div className="mx-auto max-w-[640px]">
-          <h2 className="text-[2.5rem] font-extrabold uppercase leading-tight sm:text-[3.5rem]">Sign up to participate</h2>
+          <h2 className="text-3xl font-semibold leading-tight sm:text-4xl">Sign up to participate</h2>
           <SignupForm />
         </div>
       </section>
@@ -109,8 +109,8 @@ function JoinapaloozaPage() {
   );
 }
 
-const input = "mt-1 w-full rounded-lg border-2 border-jap-lilac bg-jap-cream px-4 py-3 text-base text-jap-plum focus:border-jap-lime focus:outline-none";
-const label = "block text-sm font-bold";
+const input = "mt-2 w-full rounded-lg border border-jap-lilac bg-jap-cream px-4 py-3 text-base text-jap-plum focus:border-jap-lime focus:outline-none";
+const label = "block text-base font-medium leading-snug";
 
 function SignupForm() {
   const submit = useServerFn(submitJoinapalooza);
@@ -134,7 +134,7 @@ function SignupForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="mt-6 space-y-4">
+    <form onSubmit={onSubmit} className="mt-6 space-y-5">
       <div><label htmlFor="jap-name" className={label}>Your name (required)</label>
         <input id="jap-name" required maxLength={100} value={f.name} onChange={set("name")} className={input} /></div>
       <div><label htmlFor="jap-org" className={label}>Your group or organization (required)</label>

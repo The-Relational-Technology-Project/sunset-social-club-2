@@ -65,13 +65,16 @@ function JoinapaloozaPage() {
             <div><dt className="inline font-extrabold">When: </dt><dd className="inline">Saturday, January 30, 11am to 2pm (final timing TBD)</dd></div>
             <div><dt className="inline font-extrabold">Where: </dt><dd className="inline">Sunset Village Music Hall, 4114 Judah St</dd></div>
             <div><dt className="inline font-extrabold">Cost: </dt><dd className="inline">free for groups and free for neighbors</dd></div>
+            <div><dt className="inline font-extrabold">Who: </dt><dd className="inline">any group (formal or informal) looking for people to join!</dd></div>
           </dl>
         </div>
       </section>
 
       <section className="mx-auto max-w-[800px] space-y-6 px-5 py-10 text-[1.05rem] leading-relaxed sm:py-14 sm:text-lg">
         <p>The idea is simple. Neighborhood groups, clubs, orgs, and associations each send someone to say hello, and neighbors (hopefully hundreds) wander through and find something to join. Think community fair meets science fair, low key and neighborly. Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
-        <p className="border-l-4 border-jap-plum pl-5 font-jap-display text-2xl font-bold leading-snug sm:text-[1.75rem]">Can your group send a rep to meet neighbors? We're picturing a poster on the wall for each group and many good conversations.</p>
+        <p className="border-l-4 border-jap-plum pl-5 font-jap-display text-2xl font-bold leading-snug sm:text-[1.75rem]">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p>
+        <p>Space is limited, so sign up soon so we can save your spot.</p>
+        <p>Priority will be given to Sunset or West side groups, since those will more readily serve our neighbors.</p>
         <p>If you're interested, submit the interest form here and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
         <p>Questions can go to the <Link to="/contact" className="font-bold underline hover:text-ink">SSC contact form</Link>.</p>
       </section>

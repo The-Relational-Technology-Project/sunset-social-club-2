@@ -208,7 +208,7 @@
   --color-jap-lilac: #DCBCE8;
   --color-jap-lime: #D9E86E;
   --color-jap-cream: #FAF3EA;
-  --font-jap-display: "Fraunces", Georgia, serif;
+  --font-jap-display: "Barlow Condensed", "Arial Narrow", sans-serif;
 }
 
 .joinapalooza-page { letter-spacing: 0; }

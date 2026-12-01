@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { submitJoinapalooza } from "@/lib/joinapalooza.functions";
-import { ArrowLeft, ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowDown, ArrowUpRight, CalendarDays, MapPin, Ticket, UsersRound, Handshake, MessagesSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import community from "@/assets/joinapalooza-community.jpg.asset.json";
 import neighbors from "@/assets/joinapalooza-neighbors.png.asset.json";
@@ -16,7 +16,7 @@ const SHARE_IMAGE = `https://sunsetsocialclub.org${shareHeader.url}`;
 
 export const Route = createFileRoute("/joinapalooza")({
   head: () => ({
-    links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght,SOFT,WONK@0,700,50,1;1,700,50,1&display=swap" }],
+    links: [{ rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&display=swap" }],
     meta: [
       { title: TITLE },
       { name: "description", content: DESC },
@@ -48,10 +48,14 @@ function JoinapaloozaPage() {
             <Button asChild variant="link" className="h-auto p-0 text-sm font-semibold text-jap-lilac hover:text-jap-lime">
               <Link to="/"><ArrowLeft aria-hidden="true" />Sunset Social Club</Link>
             </Button>
-            <p className="mt-7 text-xl font-extrabold text-jap-lilac sm:text-2xl">Call for Neighborhood Groups</p>
-            <h1 className="mt-3 text-[2.75rem] font-bold leading-[1.08] sm:text-[4.5rem] lg:text-[5rem]">
-              The Sunset<br /><span className="italic text-jap-lime">Join-A-Palooza!</span>
-            </h1>
+            <p className="mt-7 flex items-center gap-3 text-lg font-extrabold text-jap-lilac sm:text-2xl"><UsersRound aria-hidden="true" className="size-7 shrink-0" />Call for Neighborhood Groups</p>
+            <div className="mt-5 flex items-center justify-between gap-8">
+              <h1 className="min-w-0 text-[4rem] font-black uppercase leading-[0.95] sm:text-[5.5rem] lg:text-[6.5rem]">
+                <span className="block text-[2.5rem] leading-tight sm:text-[3.5rem]">The Sunset</span>
+                <span className="text-jap-lime"><span className="block sm:inline">Join-A-</span><span>Palooza!</span></span>
+              </h1>
+              <Handshake aria-hidden="true" className="hidden size-28 shrink-0 -rotate-12 text-jap-lilac lg:block" strokeWidth={1.5} />
+            </div>
             <Button asChild className={cta + " mt-7"}>
               <a href="#signup">Sign up to participate<ArrowDown aria-hidden="true" /></a>
             </Button>
@@ -61,18 +65,18 @@ function JoinapaloozaPage() {
 
       <section className="bg-jap-lilac px-5 py-7 sm:py-9">
         <div className="mx-auto max-w-[960px]">
-          <dl className="space-y-2 text-base sm:text-lg">
-            <div><dt className="inline font-extrabold">When: </dt><dd className="inline">Saturday, January 30, 11am to 2pm (final timing TBD)</dd></div>
-            <div><dt className="inline font-extrabold">Where: </dt><dd className="inline">Sunset Village Music Hall, 4114 Judah St</dd></div>
-            <div><dt className="inline font-extrabold">Cost: </dt><dd className="inline">free for groups and free for neighbors</dd></div>
-            <div><dt className="inline font-extrabold">Who: </dt><dd className="inline">any group (formal or informal) looking for people to join!</dd></div>
+          <dl className="grid gap-x-10 gap-y-6 md:grid-cols-2">
+            <div className="flex items-start gap-4"><CalendarDays aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">When: </dt><dd className="mt-1 text-xl font-bold leading-snug">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div></div>
+            <div className="flex items-start gap-4"><MapPin aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Where: </dt><dd className="mt-1 text-xl font-bold leading-snug">Sunset Village Music Hall, 4114 Judah St</dd></div></div>
+            <div className="flex items-start gap-4"><Ticket aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Cost: </dt><dd className="mt-1 text-xl font-bold leading-snug">free for groups and free for neighbors</dd></div></div>
+            <div className="flex items-start gap-4"><UsersRound aria-hidden="true" className="mt-1 size-8 shrink-0" /><div><dt className="font-jap-display text-3xl font-extrabold uppercase leading-tight">Who: </dt><dd className="mt-1 text-xl font-bold leading-snug">any group (formal or informal) looking for people to join!</dd></div></div>
           </dl>
         </div>
       </section>
 
       <section className="mx-auto max-w-[800px] space-y-6 px-5 py-10 text-[1.05rem] leading-relaxed sm:py-14 sm:text-lg">
         <p>The idea is simple. Neighborhood groups, clubs, orgs, and associations each send someone to say hello, and neighbors (hopefully hundreds) wander through and find something to join. Think community fair meets science fair, low key and neighborly. Friends of ours have run joining fairs in Oakland and Philly and they've been a big success, so we're excited to try it here. We'll also have an open process for proposing new clubs, a passport game, a raffle, food and art pop-ups outside, and more fun stuff.</p>
-        <p className="border-l-4 border-jap-plum pl-5 font-jap-display text-2xl font-bold leading-snug sm:text-[1.75rem]">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p>
+        <div className="flex items-start gap-4 border-y-2 border-jap-lilac py-6"><MessagesSquare aria-hidden="true" className="mt-1 size-8 shrink-0" /><p className="text-2xl font-extrabold leading-snug">Can your group send a rep to meet neighbors? We're picturing a long shared table with a spot for your group to share info and chat with neighbors.</p></div>
         <p>Space is limited, so sign up soon so we can save your spot.</p>
         <p>Priority will be given to Sunset or West side groups, since those will more readily serve our neighbors.</p>
         <p>If you're interested, submit the interest form here and we'll be in touch with details. Thanks for everything you contribute to our community. If you know another group who should join in, please share this page!</p>
@@ -88,7 +92,7 @@ function JoinapaloozaPage() {
 
       <section id="signup" className="scroll-mt-6 bg-jap-plum px-5 py-12 text-jap-cream">
         <div className="mx-auto max-w-[640px]">
-          <h2 className="text-[2rem] font-bold leading-tight sm:text-[2.5rem]">Sign up to participate</h2>
+          <h2 className="text-[2.5rem] font-extrabold uppercase leading-tight sm:text-[3.5rem]">Sign up to participate</h2>
           <SignupForm />
         </div>
       </section>

@@ -5,6 +5,7 @@ const TONES = {
   sunset: "bg-sunset/85 hover:bg-sunset text-ink",
   wave: "bg-wave-sky hover:brightness-95 text-wave-navy",
   holiday: "bg-holiday hover:bg-holiday-hover text-holiday-ink",
+  joinapalooza: "bg-jap-lilac hover:bg-jap-lilac/90 text-jap-plum",
 };
 
 const PILLS = {
@@ -12,6 +13,7 @@ const PILLS = {
   sunset: "border-ink bg-ink text-paper",
   wave: "border-wave-navy bg-wave-yellow text-wave-navy",
   holiday: "border-holiday-ink bg-holiday-ink text-paper",
+  joinapalooza: "border-jap-plum bg-jap-lime text-jap-plum",
 };
 
 export function AnnouncementBanner() {
@@ -38,7 +40,7 @@ export function AnnouncementBanner() {
                 {a.icon}
               </span>
             )}
-            <span className={`font-bold ${a.tone === "wave" ? "min-w-0" : "shrink-0"}`}>{a.title}</span>
+            <span className={`font-bold ${a.tone === "wave" || a.tone === "joinapalooza" ? "min-w-0" : "shrink-0"}`}>{a.title}</span>
             {a.date && (
               <>
                 <span className="hidden opacity-40 sm:inline">•</span>

@@ -12,16 +12,14 @@ export const ANNOUNCEMENTS: {
   invitation?: string;
   cta?: string;
   url: string;
-  tone: "amber" | "sunset" | "wave" | "holiday";
+  tone: "amber" | "sunset" | "wave" | "holiday" | "joinapalooza";
 }[] = [
   {
-    icon: "🎶🎤🎄",
-    title: "Sunset Holiday Jamboree",
-    date: "Sunday, December 6",
-    invitation: "Come sing with your neighbors!",
+    icon: "",
+    title: "Join-A-Palooza - Saturday, January 30 - meet people and join something!",
     cta: "RSVP",
-    url: "https://luma.com/4f1omde6",
-    tone: "holiday",
+    url: "https://luma.com/9pc9jmwf",
+    tone: "joinapalooza",
   },
   {
     icon: "👋🏼",

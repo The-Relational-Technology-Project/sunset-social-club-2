@@ -66,7 +66,7 @@ function JoinapaloozaPage() {
         <div className="mx-auto max-w-[960px]">
           <dl className="grid gap-x-10 gap-y-5 md:grid-cols-2">
             <div className="md:col-span-2"><dt className="text-lg font-semibold leading-tight sm:text-xl">What: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Groups, clubs, orgs, and associations sharing a room with a bunch of neighbors cycling through to learn about them and meet each other!</dd></div>
-            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">When: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Saturday, January 30, 11am to 2pm <span className="text-base font-normal">(final timing TBD)</span></dd></div>
+            <div><dt className="text-lg font-semibold leading-tight sm:text-xl">When: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Saturday, January 30, 11am to 1:30pm</dd></div>
             <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Where: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">Sunset Village Music Hall, 4114 Judah St</dd></div>
             <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Cost: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">free for groups and free for neighbors</dd></div>
             <div><dt className="text-lg font-semibold leading-tight sm:text-xl">Who: </dt><dd className="mt-1.5 text-lg font-normal leading-relaxed sm:text-xl">any group (formal or informal) looking for people to join!</dd></div>
